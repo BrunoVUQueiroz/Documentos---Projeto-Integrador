@@ -15,10 +15,10 @@ A versão corrigida é editada no Google Documentos.
 ## Correções pedidas pelo orientador
 
 - [x] Capítulo 3 com uma subseção por PI (1 a 6): contexto, problema e resultado.
-- [x] Competências do PPC indicadas em cada projeto.
+- [x] Competências do PPC (Seção 4 do PPC de 2025) transcritas e justificadas em cada projeto.
 - [x] Matriz de evidências com links para os arquivos deste repositório.
 - [x] Analogia do futebol concentrada na fundamentação e na discussão integrada.
-- [ ] Colar o texto literal das competências do PPC nos campos marcados.
+- [ ] PI 6: preencher quando o escopo for definido.
 
 ## Evidências
 

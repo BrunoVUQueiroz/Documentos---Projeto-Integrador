@@ -1,4 +1,4 @@
-# PI 3 — Protótipo ImportFlow (Sandinox)
+# PI 3 — Análise dos Dados de Importação (Sandinox)
 
 **Empresa parceira:** Sandinox Biomateriais
 **Arquivo:** [PI3_ImportFlow_Prototipo_Sandinox.ipynb](./PI3_ImportFlow_Prototipo_Sandinox.ipynb) (notebook Google Colab)
@@ -6,12 +6,19 @@
 
 ## Resumo
 
-Primeiro protótipo de sistema para a Sandinox. O **Sandinox ImportFlow** é uma
-aplicação web que registra os processos de importação e calcula o custo de cada
-item importado. Os dashboards mostram a evolução das importações e a visão
-comercial.
+A partir do PI 3, o grupo e a empresa parceira mudaram: o trabalho passou a ser
+feito com a Sandinox. O foco do PI foi o conteúdo de análise de dados, e não o
+protótipo em si:
 
-## Funcionalidades
+- modelagem dos dados de importação em tabelas relacionadas (processos, invoices, custos e itens), com SQL;
+- regra de rateio de impostos, taxas e frete para obter o **Custo Unitário Final (CUF)** de cada item;
+- indicadores calculados com pandas: totais anuais, evolução ano a ano, os dez principais materiais e uma visão comercial;
+- dados sintéticos de 2020 a 2025, calibrados com os totais anuais da empresa.
+
+O **Sandinox ImportFlow**, uma aplicação Flask, foi só o meio de apresentar
+essas análises.
+
+## Funcionalidades do protótipo
 
 - Cadastro de processos de importação (número, canal, modal, data).
 - Registro de invoices, custos dinâmicos (impostos, taxas, frete) e itens importados.

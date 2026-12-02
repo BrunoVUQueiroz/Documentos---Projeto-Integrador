@@ -1,9 +1,6 @@
 # PI 6
 
-⏳ **Em andamento (6º semestre).**
-
-De acordo com o relatório do PI 5, o PI 6 deve implantar a previsão de estoque da
-Sandinox no sistema da empresa.
+⏳ **A definir.** Ainda não há informações sobre o escopo do PI 6.
 
 Quando o documento estiver disponível:
 
