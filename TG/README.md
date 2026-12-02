@@ -9,6 +9,7 @@
 | Arquivo | Descrição |
 |---------|-----------|
 | [TG_Bruno_Queiroz_versao_preliminar.pdf](./TG_Bruno_Queiroz_versao_preliminar.pdf) | Versão preliminar entregue ao orientador |
+| [TG_Bruno_Queiroz_corrigido.docx](./TG_Bruno_Queiroz_corrigido.docx) | Versão com as correções do orientador (abre no Google Documentos) |
 
 A versão corrigida é editada no Google Documentos.
 
