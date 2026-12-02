@@ -1,17 +1,20 @@
 # Documentação — Projetos Integradores
 
-Documentação dos Projetos Integradores (PI) do 1º ao 5º semestre do curso de
-**Ciência de Dados para Negócios** da **FATEC Votorantim** (Centro Paula Souza).
+Documentação dos Projetos Integradores (PI) do 1º ao 6º semestre e do Trabalho de
+Graduação do curso de **Ciência de Dados para Negócios** da **FATEC Votorantim**
+(Centro Paula Souza).
 
 ## Visão geral
 
-| PI | Tema | Projeto / Empresa | Documento | Status |
-|----|------|-------------------|-----------|--------|
+| PI | Tema | Projeto / Empresa | Arquivo | Status |
+|----|------|-------------------|---------|--------|
 | [PI 1](./PI1-Compreendendo-o-Negocio) | Compreendendo o Negócio | G.E.I Flow (empresa fictícia) | PDF | ✅ Disponível |
 | [PI 2](./PI2-Visualizacao-de-Dados) | Visualização de Dados | G.E.I Flow (empresa fictícia) | PDF | ✅ Disponível |
-| [PI 3](./PI3) | — | — | — | ⏳ Pendente |
-| [PI 4](./PI4) | Centralização de dados de importação | Sandinox Biomateriais | — | ⏳ Pendente |
+| [PI 3](./PI3-Prototipo-ImportFlow-Sandinox) | Protótipo ImportFlow | Sandinox Biomateriais | Notebook (.ipynb) | ✅ Disponível |
+| [PI 4](./PI4-Centralizacao-de-Dados-Sandinox) | Centralização dos dados de importação | Sandinox Biomateriais | DOCX | ✅ Disponível |
 | [PI 5](./PI5-Previsao-de-Estoque-Sandinox) | Previsão de Estoque | Sandinox Biomateriais | DOCX | ✅ Disponível |
+| [PI 6](./PI6) | Implantação da previsão (previsto) | Sandinox Biomateriais | — | ⏳ Em andamento |
+| [TG](./TG) | Portfólio Integrador | Trajetória do PI 1 ao PI 6 | PDF | 📝 Em revisão |
 
 ## Linha do tempo
 
@@ -19,9 +22,11 @@ Documentação dos Projetos Integradores (PI) do 1º ao 5º semestre do curso de
   e fornecedores. O PI 1 define o negócio (missão, mercado, concorrentes, SWOT,
   5W2H, BSC); o PI 2 trabalha persona, Design Thinking, marketing (4 P's, 5 A's),
   projeções e dashboard.
-- **PI 4 e PI 5 — Sandinox Biomateriais:** projeto com empresa parceira real. O PI 4
-  centralizou os processos de importação (ETL, PostgreSQL, Power BI, sistema
-  próprio); o PI 5 evolui para a previsão de demanda e estoque com Machine Learning.
+- **PI 3 a PI 6 — Sandinox Biomateriais:** projeto com empresa parceira real.
+  - **PI 3:** protótipo ImportFlow (Flask + SQLite) com custo unitário dos itens importados e dashboards.
+  - **PI 4:** pipeline ETL no KNIME, PostgreSQL, Power BI e sistema próprio em FastAPI.
+  - **PI 5:** previsão de demanda e estoque com Machine Learning (Random Forest).
+  - **PI 6:** implantação da previsão no sistema da empresa (previsto).
 
 ## Estrutura do repositório
 
@@ -34,13 +39,20 @@ Documentação dos Projetos Integradores (PI) do 1º ao 5º semestre do curso de
 ├── PI2-Visualizacao-de-Dados/
 │   ├── README.md
 │   └── PI2_GEIFlow_Visualizacao_de_Dados.pdf
-├── PI3/
-│   └── README.md            (aguardando documentação)
-├── PI4/
-│   └── README.md            (aguardando documentação)
-└── PI5-Previsao-de-Estoque-Sandinox/
+├── PI3-Prototipo-ImportFlow-Sandinox/
+│   ├── README.md
+│   └── PI3_ImportFlow_Prototipo_Sandinox.ipynb
+├── PI4-Centralizacao-de-Dados-Sandinox/
+│   ├── README.md
+│   └── PI4_Relatorio_Final_Sandinox.docx
+├── PI5-Previsao-de-Estoque-Sandinox/
+│   ├── README.md
+│   └── PI5_Relatorio_Tecnico_Sandinox.docx
+├── PI6/
+│   └── README.md            (em andamento)
+└── TG/
     ├── README.md
-    └── PI5_Relatorio_Tecnico_Sandinox.docx
+    └── TG_Bruno_Queiroz_versao_preliminar.pdf
 ```
 
 ## Como adicionar um novo documento
@@ -48,9 +60,9 @@ Documentação dos Projetos Integradores (PI) do 1º ao 5º semestre do curso de
 1. Coloque o arquivo na pasta do PI correspondente, usando o padrão de nome
    `PI<n>_<Projeto>_<Tema>.<ext>`.
 2. Se o tema do PI ainda não estiver no nome da pasta, renomeie-a
-   (ex.: `PI3` → `PI3-<Tema>`) e atualize os links deste README.
+   (ex.: `PI6` → `PI6-<Tema>`) e atualize os links deste README.
 3. Atualize o `README.md` da pasta com o resumo e os integrantes.
 4. Atualize a tabela **Visão geral** acima.
 
-> ⚠️ Dados brutos das empresas parceiras (ex.: Sandinox) **não** devem ser
-> versionados neste repositório.
+> ⚠️ Dados brutos das empresas parceiras (ex.: Sandinox), tokens e senhas
+> **não** devem ser versionados neste repositório.
